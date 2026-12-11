@@ -32,6 +32,15 @@ export function SiteFooter() {
           Privacy Policy
           <span className="sr-only"> (opens in a new window)</span>
         </a>
+        <a
+          href="https://highmoral.ca"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="py-2 transition-colors hover:text-white"
+        >
+          Website by <span className="font-semibold tracking-[0.06em]">HIGH MORAL</span>
+          <span className="sr-only"> (opens in a new window)</span>
+        </a>
       </div>
     </footer>
   )
